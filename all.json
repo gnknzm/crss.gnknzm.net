@@ -7036,5 +7036,11 @@
     "text": "天変地異のペンチの部分",
     "vector_string": "CRSS:1.0/SI:H/GC:H/UK:L/TL:N/CA:L",
     "id": "CRE-2026-58075"
+  },
+  {
+    "author": "yu-32",
+    "text": "タイトなタイトル",
+    "vector_string": "CRSS:1.0/SI:H/GC:H/UK:L/TL:N/CA:L",
+    "id": "CRE-2026-58076"
   }
 ]
